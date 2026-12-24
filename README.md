@@ -16,7 +16,11 @@
 
 ---
 
-### 🧠 About me
+### 🧠 Sobre mim
 
-Sou entusiasta da tecnologia, com foco em desenvolvimento Backend, especialmente com Java. Meu objetivo é seguir carreira em DevOps e Machine Learning, com foco em MLOps, ampliando minha visão sobre todo o ciclo de vida de uma aplicação, do código ao deploy de modelos em produção.
+Sou apaixonado por tecnologia e venho focando em desenvolvimento backend, principalmente com Java. Quero construir minha carreira em DevOps e Machine Learning, com foco em MLOps, para entender na prática todo o ciclo de uma aplicação: escrever o código, testar, fazer o deploy, monitorar e levar modelos de ML até a produção.
 
+### 🛠️ Projetos
+
+Construindo um **[sistema bancário em Java](https://github.com/Souzathepc/sistema-bancario)**<br>
+<sub>- Aplicação de terminal com menu interativo, feita para praticar lógica e orientação a objetos.</sub>
